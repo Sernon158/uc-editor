@@ -8,12 +8,9 @@
   ],
   "routes": [
     {
-        "src": "/updateTools(.*)",
-        "dest": "/thispagedoesnotexist"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/$1"
+        "src": "/updateTools.*",
+        "status": 308,
+        "headers": { "Location": "/" }
     }
   ]
 }
